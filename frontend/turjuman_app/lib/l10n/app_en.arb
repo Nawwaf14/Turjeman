@@ -1,0 +1,63 @@
+{
+  "@@locale": "en",
+  "appTitle": "Turjuman Al-Quran",
+  "@appTitle": {
+    "description": "The application title"
+  },
+  "startListening": "Start Listening",
+  "@startListening": {
+    "description": "Button label to start listening"
+  },
+  "stopListening": "Stop Listening",
+  "@stopListening": {
+    "description": "Button label to stop listening"
+  },
+  "listening": "Listening...",
+  "@listening": {
+    "description": "Status when actively listening"
+  },
+  "processing": "Processing...",
+  "@processing": {
+    "description": "Status when processing audio"
+  },
+  "waitingForRecitation": "Waiting for recitation...",
+  "@waitingForRecitation": {
+    "description": "Placeholder text when no ayah detected"
+  },
+  "translationLabel": "Translation",
+  "@translationLabel": {
+    "description": "Label for translation section"
+  },
+  "tafsirLabel": "Tafsir",
+  "@tafsirLabel": {
+    "description": "Label for tafsir section"
+  },
+  "surah": "Surah",
+  "@surah": {
+    "description": "Surah label"
+  },
+  "ayah": "Ayah",
+  "@ayah": {
+    "description": "Ayah label"
+  },
+  "connectionError": "Connection error. Please check your network.",
+  "@connectionError": {
+    "description": "Error message for connection issues"
+  },
+  "microphonePermissionDenied": "Microphone permission denied. Please enable it in settings.",
+  "@microphonePermissionDenied": {
+    "description": "Error when microphone permission is denied"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings menu label"
+  },
+  "serverAddress": "Server Address",
+  "@serverAddress": {
+    "description": "Label for server address setting"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Label for language setting"
+  }
+}

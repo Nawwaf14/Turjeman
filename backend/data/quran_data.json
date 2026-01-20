@@ -1,0 +1,231 @@
+{
+  "surahs": [
+    {
+      "number": 1,
+      "name": "الفاتحة",
+      "name_en": "Al-Fatiha",
+      "ayahs": [
+        {
+          "number": 1,
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "translation": "In the name of Allah, the Most Gracious, the Most Merciful.",
+          "tafsir": "This is the Basmalah. It is recommended to begin all actions with it. It means: I begin with every name that belongs to Allah, seeking His help and blessings."
+        },
+        {
+          "number": 2,
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "translation": "All praise is due to Allah, Lord of the worlds.",
+          "tafsir": "Al-Hamd means praise and thanks combined. Allah is praised for His perfect attributes and thanked for His countless blessings. Rabb means the Creator, Owner, and Sustainer of everything."
+        },
+        {
+          "number": 3,
+          "arabic": "الرَّحْمَٰنِ الرَّحِيمِ",
+          "translation": "The Most Gracious, the Most Merciful.",
+          "tafsir": "Ar-Rahman indicates the vastness of Allah's mercy that encompasses all creation. Ar-Raheem indicates the mercy specifically for the believers in the Hereafter."
+        },
+        {
+          "number": 4,
+          "arabic": "مَالِكِ يَوْمِ الدِّينِ",
+          "translation": "Master of the Day of Judgment.",
+          "tafsir": "Allah is the sole Owner and Ruler of the Day of Recompense, when all beings will be judged. This reminds us of accountability."
+        },
+        {
+          "number": 5,
+          "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "translation": "You alone we worship, and You alone we ask for help.",
+          "tafsir": "This is the essence of Tawheed. We dedicate all worship exclusively to Allah and seek help only from Him, recognizing our complete dependence on Him."
+        },
+        {
+          "number": 6,
+          "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+          "translation": "Guide us to the straight path.",
+          "tafsir": "We ask Allah for guidance to the clear, direct path that leads to His pleasure and Paradise. This path is Islam, the Quran, and the Sunnah."
+        },
+        {
+          "number": 7,
+          "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+          "translation": "The path of those upon whom You have bestowed favor, not of those who have earned Your anger or of those who are astray.",
+          "tafsir": "The blessed path is that of the Prophets, truthful ones, martyrs, and righteous. Those who earned anger knew the truth but rejected it. Those astray are ignorant of the truth."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "البقرة",
+      "name_en": "Al-Baqarah",
+      "ayahs": [
+        {
+          "number": 1,
+          "arabic": "الم",
+          "translation": "Alif, Lam, Meem.",
+          "tafsir": "These are the huroof muqatta'at (disconnected letters). Their meaning is known only to Allah. They demonstrate the miraculous nature of the Quran, composed of the same letters Arabs use yet inimitable."
+        },
+        {
+          "number": 2,
+          "arabic": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ",
+          "translation": "This is the Book about which there is no doubt, a guidance for those conscious of Allah.",
+          "tafsir": "The Quran is absolutely free from any doubt or falsehood. It is a complete guidance, but only those who have Taqwa (God-consciousness) benefit from it fully."
+        },
+        {
+          "number": 3,
+          "arabic": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ",
+          "translation": "Who believe in the unseen, establish prayer, and spend out of what We have provided for them.",
+          "tafsir": "The Muttaqeen are described: they believe in what cannot be seen (Allah, angels, afterlife), perform prayer properly with its conditions and pillars, and spend from their wealth in charity."
+        },
+        {
+          "number": 4,
+          "arabic": "وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ",
+          "translation": "And who believe in what has been revealed to you and what was revealed before you, and of the Hereafter they are certain.",
+          "tafsir": "True believers accept all divine revelations: the Quran and previous scriptures in their original form. They have firm certainty (Yaqeen) in the Hereafter, not mere possibility."
+        },
+        {
+          "number": 5,
+          "arabic": "أُولَٰئِكَ عَلَىٰ هُدًى مِنْ رَبِّهِمْ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
+          "translation": "Those are upon guidance from their Lord, and it is those who are the successful.",
+          "tafsir": "These believers are on the straight path from Allah, and they are the truly successful ones who will attain Paradise and be saved from Hellfire."
+        },
+        {
+          "number": 6,
+          "arabic": "إِنَّ الَّذِينَ كَفَرُوا سَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُونَ",
+          "translation": "Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them - they will not believe.",
+          "tafsir": "Those whose hearts are sealed due to their persistent rejection will not benefit from warnings. This refers to stubborn disbelievers, not all non-Muslims."
+        },
+        {
+          "number": 7,
+          "arabic": "خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+          "translation": "Allah has set a seal upon their hearts and upon their hearing, and over their vision is a veil. And for them is a great punishment.",
+          "tafsir": "As a consequence of their rejection, Allah sealed their hearts from guidance. Their ears don't hear truth, their eyes don't see evidence. This sealing is a punishment for their initial rejection."
+        },
+        {
+          "number": 8,
+          "arabic": "وَمِنَ النَّاسِ مَنْ يَقُولُ آمَنَّا بِاللَّهِ وَبِالْيَوْمِ الْآخِرِ وَمَا هُمْ بِمُؤْمِنِينَ",
+          "translation": "And of the people are some who say, 'We believe in Allah and the Last Day,' but they are not believers.",
+          "tafsir": "This begins the description of hypocrites (Munafiqeen). They claim faith with their tongues while their hearts harbor disbelief. They are the most dangerous group."
+        },
+        {
+          "number": 9,
+          "arabic": "يُخَادِعُونَ اللَّهَ وَالَّذِينَ آمَنُوا وَمَا يَخْدَعُونَ إِلَّا أَنْفُسَهُمْ وَمَا يَشْعُرُونَ",
+          "translation": "They think to deceive Allah and those who believe, but they deceive not except themselves and perceive it not.",
+          "tafsir": "Hypocrites attempt deception, thinking they can fool Allah and believers. In reality, they only harm themselves, as Allah knows what is in their hearts."
+        },
+        {
+          "number": 10,
+          "arabic": "فِي قُلُوبِهِمْ مَرَضٌ فَزَادَهُمُ اللَّهُ مَرَضًا وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ",
+          "translation": "In their hearts is disease, so Allah has increased their disease; and for them is a painful punishment because they habitually used to lie.",
+          "tafsir": "The disease is doubt, hypocrisy, and evil intentions. As they persisted in sin, Allah increased their spiritual sickness. Their lies and deception earn them painful punishment."
+        }
+      ]
+    },
+    {
+      "number": 112,
+      "name": "الإخلاص",
+      "name_en": "Al-Ikhlas",
+      "ayahs": [
+        {
+          "number": 1,
+          "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+          "translation": "Say, 'He is Allah, [who is] One.'",
+          "tafsir": "Allah commands the Prophet to proclaim His absolute Oneness. Ahad means unique, with no partner, equal, or rival in His essence, attributes, or actions."
+        },
+        {
+          "number": 2,
+          "arabic": "اللَّهُ الصَّمَدُ",
+          "translation": "Allah, the Eternal Refuge.",
+          "tafsir": "As-Samad means the One to whom all creation turns for their needs. He is Self-Sufficient, depending on none, while all depend on Him."
+        },
+        {
+          "number": 3,
+          "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "translation": "He neither begets nor is born.",
+          "tafsir": "Allah has no children and was not born from anyone. This refutes all claims of Allah having offspring, affirming His eternal, uncreated nature."
+        },
+        {
+          "number": 4,
+          "arabic": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+          "translation": "Nor is there to Him any equivalent.",
+          "tafsir": "No one and nothing is equal or comparable to Allah in any way. He is unique in every aspect of His being."
+        }
+      ]
+    },
+    {
+      "number": 113,
+      "name": "الفلق",
+      "name_en": "Al-Falaq",
+      "ayahs": [
+        {
+          "number": 1,
+          "arabic": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+          "translation": "Say, 'I seek refuge in the Lord of daybreak.'",
+          "tafsir": "We are commanded to seek Allah's protection. Al-Falaq refers to the dawn, symbolizing Allah's power to bring light after darkness."
+        },
+        {
+          "number": 2,
+          "arabic": "مِنْ شَرِّ مَا خَلَقَ",
+          "translation": "From the evil of that which He created.",
+          "tafsir": "We seek protection from all evil in creation - harmful creatures, people, jinn, and any other source of harm."
+        },
+        {
+          "number": 3,
+          "arabic": "وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+          "translation": "And from the evil of darkness when it settles.",
+          "tafsir": "Darkness brings dangers both physical and spiritual. Evil creatures and acts often occur under cover of night."
+        },
+        {
+          "number": 4,
+          "arabic": "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ",
+          "translation": "And from the evil of the blowers in knots.",
+          "tafsir": "This refers to those who practice black magic by blowing on knots while casting spells. We seek protection from all forms of sorcery."
+        },
+        {
+          "number": 5,
+          "arabic": "وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+          "translation": "And from the evil of an envier when he envies.",
+          "tafsir": "Hasad (envy) can cause real harm through evil eye. We seek protection from those who wish evil upon us due to jealousy."
+        }
+      ]
+    },
+    {
+      "number": 114,
+      "name": "الناس",
+      "name_en": "An-Nas",
+      "ayahs": [
+        {
+          "number": 1,
+          "arabic": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+          "translation": "Say, 'I seek refuge in the Lord of mankind.'",
+          "tafsir": "We seek protection with Allah in His attribute as Lord (Rabb) of all humanity - their Creator, Sustainer, and Master."
+        },
+        {
+          "number": 2,
+          "arabic": "مَلِكِ النَّاسِ",
+          "translation": "The Sovereign of mankind.",
+          "tafsir": "Allah is the true King of all people, with complete authority and control over their affairs."
+        },
+        {
+          "number": 3,
+          "arabic": "إِلَٰهِ النَّاسِ",
+          "translation": "The God of mankind.",
+          "tafsir": "Allah alone deserves worship from humanity. These three attributes (Lord, King, God) establish complete divine authority."
+        },
+        {
+          "number": 4,
+          "arabic": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
+          "translation": "From the evil of the retreating whisperer.",
+          "tafsir": "Al-Waswas is Satan who whispers evil thoughts. Al-Khannas means he retreats when Allah is remembered, then returns when one is heedless."
+        },
+        {
+          "number": 5,
+          "arabic": "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ",
+          "translation": "Who whispers in the breasts of mankind.",
+          "tafsir": "Satan whispers evil suggestions into people's hearts, trying to lead them astray from the straight path."
+        },
+        {
+          "number": 6,
+          "arabic": "مِنَ الْجِنَّةِ وَالنَّاسِ",
+          "translation": "From among the jinn and mankind.",
+          "tafsir": "Evil whisperers can be from jinn (shayateen) or from humans (evil companions who encourage sin). We seek protection from both."
+        }
+      ]
+    }
+  ]
+}

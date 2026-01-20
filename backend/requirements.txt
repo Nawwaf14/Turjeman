@@ -1,0 +1,19 @@
+# Core FastAPI dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+websockets==12.0
+python-multipart==0.0.6
+
+# Fuzzy matching (no C++ required)
+thefuzz==0.22.1
+rapidfuzz==3.6.1
+
+# Audio processing (uses pure Python)
+numpy==1.26.3
+
+# Optional: Whisper (comment out if you want to use mock transcription)
+# For Whisper, you have two options:
+# Option 1: Use openai-whisper (requires ffmpeg installed on system)
+# pip install openai-whisper
+# Option 2: Use faster-whisper (requires Visual C++ Build Tools)
+# pip install faster-whisper

@@ -1,0 +1,18 @@
+{
+  "@@locale": "ar",
+  "appTitle": "ترجمان القرآن",
+  "startListening": "ابدأ الاستماع",
+  "stopListening": "أوقف الاستماع",
+  "listening": "جارٍ الاستماع...",
+  "processing": "جارٍ المعالجة...",
+  "waitingForRecitation": "في انتظار التلاوة...",
+  "translationLabel": "الترجمة",
+  "tafsirLabel": "التفسير",
+  "surah": "سورة",
+  "ayah": "آية",
+  "connectionError": "خطأ في الاتصال. يرجى التحقق من الشبكة.",
+  "microphonePermissionDenied": "تم رفض إذن الميكروفون. يرجى تمكينه من الإعدادات.",
+  "settings": "الإعدادات",
+  "serverAddress": "عنوان الخادم",
+  "language": "اللغة"
+}
