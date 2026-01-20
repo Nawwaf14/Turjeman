@@ -307,4 +307,4 @@ This project is for educational purposes. Quran text and translations should be 
 
 **بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ**
 #   T u r j e m a n  
- 
+ "# Turjeman" 
